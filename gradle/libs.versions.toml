@@ -11,7 +11,7 @@ kotlinx-resources = "0.16.2"
 compatibility = "0.18.2"
 kover = "0.9.11"
 publish = "0.37.0"
-ktlintPlugin = "14.2.0"
+ktlintPlugin = "15.0.1"
 ktlint = "1.8.0"
 
 [libraries]
